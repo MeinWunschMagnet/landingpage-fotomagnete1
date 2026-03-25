@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MeinWunschMagnet</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #0b0f19;
+  color: white;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 48px;
+  font-weight: 800;
+}
+
+.green { color: #4F6A64; }
+
+.sub {
+  color: rgba(255,255,255,0.6);
+  font-size: 18px;
+  margin-top: 20px;
+}
+
+button {
+  background: #4F6A64;
+  color: white;
+  border: none;
+  padding: 18px 30px;
+  font-size: 18px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+button:hover { background: #3f5752; }
+
+.section {
+  padding: 80px 20px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  border-radius: 16px;
+}
+
+input, textarea {
+  padding: 15px;
+  border-radius: 10px;
+  border: none;
+  width: 100%;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 500px;
+  margin: auto;
+}
+</style>
+</head>
+
+<body>
+
+<section class="container">
+<h1>Personalisierte Fotomagnete für<br><span class="green">Gruppen & Organisationen</span></h1>
+<p class="sub">Perfekt als Erinnerung, Fanartikel oder kreative Einnahmequelle.</p>
+<br>
+<button onclick="document.getElementById('kontakt').scrollIntoView({behavior:'smooth'})">
+Jetzt unverbindlich anfragen
+</button>
+</section>
+
+<section class="section">
+<div class="container">
+<h2>Einsatzbereiche</h2>
+<div class="cards">
+<div class="card">⚽ Vereine & Teams</div>
+<div class="card">🎒 Schulen & Kindergärten</div>
+<div class="card">🏢 Firmen</div>
+<div class="card">🎉 Events</div>
+</div>
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+<h2>Vorteile</h2>
+<div class="cards">
+<div class="card">💶 Einnahmen möglich</div>
+<div class="card">❤️ Emotionale Erinnerung</div>
+<div class="card">⚡ Einfach umzusetzen</div>
+<div class="card">👥 Für alle geeignet</div>
+</div>
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+<h2>Preise</h2>
+<p>50 Stück → ab 2,25€</p>
+<p>100 Stück → ab 2,15€</p>
+</div>
+</section>
+
+<section id="kontakt" class="section">
+<div class="container">
+<h2>Anfrage senden</h2>
+
+<form>
+<input type="text" placeholder="Name" required>
+<input type="email" placeholder="E-Mail" required>
+<input type="text" placeholder="Organisation">
+<textarea placeholder="Nachricht"></textarea>
+<button type="submit">Anfrage senden</button>
+</form>
+
+</div>
+</section>
+
+</body>
+</html>
